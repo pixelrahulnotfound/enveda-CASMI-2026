@@ -1,0 +1,30 @@
+# Local-only working notes and agent instructions
+knowledge.md
+kaggle_submission_agent_prompt.md
+
+# Public notebook snapshots / research downloads (do not commit)
+research/
+
+# Secrets and credentials
+kaggle.json
+.kaggle/
+.env
+*.token
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Kernel run artifacts
+kernel/output/
+kernel/*.log
+submission*.csv
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
