@@ -19,6 +19,15 @@ notebook outputs up to 25 ranked candidate SMILES per `molecule_id` and is score
 | Metadata | `kernel/kernel-metadata.json` |
 | Internet | disabled |
 | Accelerator | NvidiaTeslaT4 |
+| Kernel version | 1 (completed on GPU, ~55 min) |
+| Submission ref | `59477004` (status: PENDING at handoff) |
+
+Output validation (downloaded kernel output):
+
+- `submission.csv`: 400 rows × 2 columns (`molecule_id`, `smiles`).
+- All 400 expected IDs present exactly once, in sample-submission order; no extra/missing IDs.
+- 3–25 semicolon-separated candidates per row (mean 24.14); no empty values.
+- Notebook log reports `SUBMISSION READY ... molecules 400` and the DreaMS reorder scored 398/400 rows.
 
 Push and submit:
 
