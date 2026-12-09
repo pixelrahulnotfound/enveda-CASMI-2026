@@ -1,6 +1,11 @@
 # Local-only working notes and agent instructions
 knowledge.md
 kaggle_submission_agent_prompt.md
+prompt.md
+
+# Large local working data (keep code under work/graft)
+work/**/*.parquet
+work/**/*.csv
 
 # Public notebook snapshots / research downloads (do not commit)
 research/
