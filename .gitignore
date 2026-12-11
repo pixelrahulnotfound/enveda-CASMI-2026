@@ -33,3 +33,7 @@ submission*.csv
 .DS_Store
 .vscode/
 .idea/
+
+# Kernel download outputs
+out_*/
+work/graft/run*/
